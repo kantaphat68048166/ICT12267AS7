@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop Lab 7 - Modern Form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="CSS.css">
+</head>
+<body>
+    <div class="video-container">
+      <div class="header-title">
+        <h1>Kantaphat Mailueang</h1>
+    </div>
+        <video autoplay loop muted class="video-bg">
+            <source src="204006-923133925_small.mp4" type="video/mp4">
+        </video>
+        
+        <div class="form-container">
+            <form action="#" method="post">
+                <h2 class="fw-bold mb-4">แบบฟอร์มลงทะเบียน</h2>
+                
+                <div class="form-group mb-3 text-start">
+                    <label class="form-label ms-2">ชื่อ-นามสกุล:</label>
+                    <input type="text" class="form-control rounded-pill px-3" placeholder="กรุณากรอกชื่อ-นามสกุล" required>
+                </div>
+                
+                <div class="form-group mb-3 text-start">
+                    <label class="form-label ms-2">อีเมล:</label>
+                    <input type="email" class="form-control rounded-pill px-3" placeholder="example@domain.com" required>
+                </div>
+
+                <div class="form-group mb-3 text-start">
+                    <label class="form-label ms-2">รหัสผ่าน:</label>
+                    <input type="password" class="form-control rounded-pill px-3" required>
+                </div>
+
+                <div class="form-group mb-3 text-start">
+                    <label class="ms-2 me-3">เพศ:</label>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="gender" id="male" value="male">
+                        <label class="form-check-label" for="male">ชาย</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="gender" id="female" value="female">
+                        <label class="form-check-label" for="female">หญิง</label>
+                    </div>
+                </div>
+                
+                <div class="form-group mb-4 text-start">
+                    <label class="form-label ms-2">ตำแหน่ง:</label>
+                    <select class="form-select rounded-pill px-3">
+                        <option value="" selected disabled>Please select a position</option>
+                        <option value="manager">Manager</option>
+                        <option value="developer">Developer</option>
+                        <option value="designer">Designer</option>
+                    </select>
+                </div>
+                
+                <div class="d-flex justify-content-center gap-3">
+                    <button type="submit" class="btn btn-primary rounded-pill px-4 shadow-sm">ลงทะเบียน</button>
+                    <button type="reset" class="btn btn-outline-danger rounded-pill px-4">ล้างข้อมูล</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="video-controls">
+            <button class="btn btn-warning rounded-pill" onclick="document.querySelector('video').play()">
+                <i class="bi bi-play-circle"></i> Play
+            </button>
+            <button class="btn btn-danger rounded-pill" onclick="document.querySelector('video').pause()">
+                <i class="bi bi-stop-circle"></i> Stop
+            </button>
+        </div>
+    </div>
+</body>
+</html>
